@@ -1,0 +1,6 @@
+{
+  "name": "منبه العائلة",
+  "description": "منبه مشترك لجميع أفراد العائلة على نفس شبكة الواي فاي. يتيح لأي شخص إضافة منبه، أو إيقافه عندما يرن، لمساعدة العائلة على الاستيقاظ معاً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
